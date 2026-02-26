@@ -1,0 +1,42 @@
+﻿; ---- Created by Uno Tag Team Patcher ---- ;
+
+
+
+
+[Info]
+name = "Weiss Schnee" 
+displayname = "Weiss" 
+versiondate = 09,30,2009    
+mugenversion = 1.0          
+author = "k6666orochi"         
+pal.defaults = 1,2,3,4,5,6,7,8,9,10,11,12      
+
+[Files]
+cmd     =Weiss_unotag\Weiss.cmd
+cns     = Weiss.cns
+st      = Weiss.cns
+st2     = Helpers.cns
+st3     =Weiss_unotag\-2-3.cns
+stcommon = Weiss_common.cns
+sprite  = Weiss.sff
+anim    = Weiss.air
+sound   = Weiss.snd
+st9=Weiss_unotag\tag_system.cns
+
+[Palette Keymap]
+a = 1
+b = 2
+c = 3
+x = 4
+y = 5
+z = 6
+a2 = 7
+b2 = 8
+c2 = 9
+x2 = 10
+y2 = 11
+z2 = 12
+
+[Arcade]
+
+
